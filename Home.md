@@ -83,7 +83,15 @@
 ![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/1920821e-1171-4f08-8477-365a1f48bb97)
 ![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/4ff886e6-62cb-4630-8a8a-bc06da247c1f)
 
-21.
+21.netstat -r: it display the content of IP routing table.
+
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/26ee45de-20e6-44ba-aadd-b974ddfab79f)
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/c4a56b4d-4d35-48a0-bebe-5327e34ab75b)
+
+22. arp -a  An ARP cache is a collection of Address Resolution Protocol entries that are created when an IP address is resolved to a MAC address.
+
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/f5f69233-de17-454f-82c0-4fc8267e2caf)
+
 
 
 
