@@ -26,3 +26,25 @@
 
 ![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/f0266df0-d595-42e7-a6b4-8a3acc98027e)
 
+8."ipconfig /showclassid Adapter"
+
+9. "ipconfig /setclassid Adapter"
+
+10. "ipconfig /?"
+
+11. ping: used to troubleshoot connectivity, reachability, and name resolution. 
+
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/dca3edd7-e1d8-498a-905f-8482e9aeaa15)
+
+   ping for not reachable address
+
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/e39ad194-b7b1-4ea4-a8d1-7fdb643c4ae7)
+
+12. tracert: it is used to find no. of hops to reach the destination host.
+
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/995550b0-9890-437d-98d6-18e7d1379787)
+
+
+
+
+
