@@ -62,9 +62,29 @@
 
 ![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/a86a56ba-fa35-4d5b-857c-32eb8c332f72)
 
-16. netstat -e:
+16. netstat -e: Display ethernet statistics  such as  number of byte and packet sent  and received.
 
 ![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/e5980dc6-f26c-42db-8e72-780e3cb4c399)
+
+17. netstat -n: it display address and port in numerical form
+
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/a67af88c-69d3-4b17-aa86-d316a73b117b)
+
+18. netstat -o: display TCP connection and includes the process ID  for  each connection 
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/9e7bbb1f-8610-472b-9b2f-eaf4aacce5f1)
+
+19. netstat -p: proto may be any  of the TCP UDP TCPv6 UDPv6
+
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/39494a02-c914-44a2-84fd-04197110554b)
+
+20. netstat -s:
+
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/b940bf33-5d80-43b0-a86c-6505b5790305)
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/1920821e-1171-4f08-8477-365a1f48bb97)
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/4ff886e6-62cb-4630-8a8a-bc06da247c1f)
+
+21.
+
 
 
 
