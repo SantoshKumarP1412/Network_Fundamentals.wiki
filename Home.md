@@ -44,6 +44,31 @@
 
 ![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/995550b0-9890-437d-98d6-18e7d1379787)
 
+13. nslookup: (also known as Name Server Lookup) Command Line utility helps to get the name server information of a particular host.
+
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/d070cc2e-87e3-4d64-8b1f-37d33d1525a1)
+
+   nslook -type= A google.com  The A DNS Record usually holds a 32 bit IPv4 address, whereas the AAAA DNS Record holds a 128 bit IPv6 address.
+
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/15417600-bfc6-4e3c-aa5e-0d94d7d1cc4b)
+
+14. netstat: Network statistics  command is a networking tool used for troubleshooting and configuration, that can also serve as a monitoring tool for connections over the network. 
+
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/f116d400-c118-420e-a7c9-20aa0427b7c5)
+
+15.  netstat -a:  Display all active TCP connection.
+
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/f097b83d-1ea6-48a6-821e-3ae2a31cbbe9)
+
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/a86a56ba-fa35-4d5b-857c-32eb8c332f72)
+
+16. netstat -e:
+
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/e5980dc6-f26c-42db-8e72-780e3cb4c399)
+
+
+
+
 
 
 
