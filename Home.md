@@ -31,6 +31,7 @@
 
 
 9. "ipconfig /setclassid Adapter"
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/edd8a7ed-0b1d-4c29-bea3-466fc8735578)
 
 10. "ipconfig /?" 
 
