@@ -27,10 +27,12 @@
 ![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/f0266df0-d595-42e7-a6b4-8a3acc98027e)
 
 8."ipconfig /showclassid Adapter"
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/23c7ea91-3167-4100-8801-67bee88b90fc)
+
 
 9. "ipconfig /setclassid Adapter"
 
-10. "ipconfig /?"
+10. "ipconfig /?" 
 
 11. ping: used to troubleshoot connectivity, reachability, and name resolution. 
 
