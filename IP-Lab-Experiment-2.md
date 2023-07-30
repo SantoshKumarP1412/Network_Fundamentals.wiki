@@ -31,6 +31,61 @@
  
 ![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/d1d07662-de12-453f-b11e-774388accf2a)
 
+   b) Type tracert -d google.com
+
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/0f582153-e61d-42b1-8899-dde3906657ed)
+
+  How many hops is your machine away from google.com?
+
+   13
+
+  Wait for a while and execute the same command again. Is the output the same as the first time? Observe and compare the difference and explain the 
+  reason.
+
+  No. One reason for having different output could be that the google.com server could be using Load Balancing and the second request receives a response 
+  from a different server.
+
+3.
+
+   a) Use netstat to display information about the routing table.
+
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/b1e05d89-c35b-469f-82e9-8a2df549cedd)
+
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/9eedb32a-8082-4518-b2db-96b5f3881cd6)
+
+
+   b) Use netstat to display about ethernet statistics.
+
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/222466e7-5b5c-43e5-ae5f-b32ce2ad4bd5)
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/cc113084-3092-4966-b734-2f7d91f2b511)
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/225e4b55-d3b8-41bb-8778-a9a057211af9)
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/eea255f7-870a-4117-ae6d-8fa74ecd6c71)
+
+4. What is the purpose of NSLOOKUP?
+   
+   The purpose of NSLOOKUP (Name Server Lookup) is to query the Domain Name System (DNS) to obtain information about domain names, IP addresses, and 
+   other DNS-related information
+
+   a) Use nslookup to find out the internet address of the domain amrita.edu.
+
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/31357c13-7819-4443-b126-6a3ce4c24760)
+
+   b) What is the mail exchanger for the domain google.com.
+ 
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/656044fc-3416-40fc-9a29-ac22fa02b4b6)
+ 
+   c) What is the name server for amrita.edu.
+
+
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/a94f6797-77cf-4989-95c0-0ff11726777a)
+
+
+
+
+
+
+
+  
 
 
 
