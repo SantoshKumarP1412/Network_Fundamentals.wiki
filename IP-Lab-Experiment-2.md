@@ -112,6 +112,39 @@ RARP is a less commonly used protocol that serves the opposite purpose of ARP. I
 
     b) Using tcpdump, get the information about the general incoming network traffic with ip address on specific interface. 
 
+7. Wireshark
+
+    1)You, as a SOC analyst noted that someone tried to send information (PING) to unknown IP address, and you are suspecting some malicious information 
+      might transferred in it. Analyze the traffic file.
+
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/d812d87e-0df4-4120-8aa0-1fe4df8b2269)
+
+     a) Find the data transferred.
+
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/31c542ee-bff7-4338-b2ab-d67a66d72760)
+
+     b) Find the source and destination IP of that log.
+
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/11e5f5aa-0e22-465e-a044-202eaf2ea56a)
+
+     c) Find the Data length (Bytes) and verify the checksum status on destination.
+
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/8f55b574-24b0-4af5-bd31-bf1c8948dd85)
+
+2. Now you have found that some kind of file has been downloaded by insider in
+   unencrypted web traffic. 
+
+    a) Find the name and type of file.
+
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/a2b413e3-baca-4d64-82b7-1a0e08c3f5f2)
+
+    b) Export that file from that web traffic, then analyze the file for any secret information.
+
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/d7c5acd3-40a1-4381-a402-505e8dc4f30a)
+
+    c) Find the hostname in which the file is stored.
+
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/0f8d6be5-588b-47c8-9a83-aa627d5c6a5e)
 
 
 
