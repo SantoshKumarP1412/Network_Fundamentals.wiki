@@ -80,6 +80,24 @@
 ![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/a94f6797-77cf-4989-95c0-0ff11726777a)
 
 
+5. What is ARP and RARP?
+
+Address Resolution Protocol (ARP):
+ARP is used to resolve or map an IP address (network layer address) to a MAC address (data link layer address) on a local network. 
+
+
+Reverse Address Resolution Protocol (RARP):
+RARP is a less commonly used protocol that serves the opposite purpose of ARP. It is used to resolve or map a MAC address to an IP address.
+
+   a) Use arp command to find the gateway address and host systems hardware address.
+
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/056d8868-4aba-4293-9832-586625dcc456)
+
+   b) How do you find the arp entries for a particular interface?
+
+
+   c) How do delete an arp entry?
+   d) How do you add and arp entry in arpcache?
 
 
 
