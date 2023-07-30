@@ -95,9 +95,22 @@ RARP is a less commonly used protocol that serves the opposite purpose of ARP. I
 
    b) How do you find the arp entries for a particular interface?
 
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/722a3557-eb56-4ccd-b7e2-48fdd79535d2)
 
    c) How do delete an arp entry?
+
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/e425dff4-596c-4e58-adf0-d577ca54a951)
+
    d) How do you add and arp entry in arpcache?
+
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/5a3761f2-8c21-4da7-ba13-96ea9a4abc6f)
+
+6. TCPDUMP tool: TCPDUMP is a powerful command-line packet analyzer tool used to capture and analyze network traffic in real-time.
+
+    a)Using tcpdump, get the information about the general incoming network traffic with domain names.
+
+
+    b) Using tcpdump, get the information about the general incoming network traffic with ip address on specific interface. 
 
 
 
