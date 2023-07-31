@@ -146,6 +146,37 @@ RARP is a less commonly used protocol that serves the opposite purpose of ARP. I
 
 ![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/0f8d6be5-588b-47c8-9a83-aa627d5c6a5e)
 
+3. 
+
+    a) Analyze the traffic and find those conversations and extract the sensitive information in it.
+
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/8ae7ab9c-160f-4900-ac26-55e109b9ac49)
+
+     b)Find the call-ID when the status of the call is ringing
+
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/e15feacc-49f6-461d-bc4e-6df0915822d4)
+
+4.  On further investigation, you have a suspect on some wireless device communications. List out the Bluetooth devices communications from this traffic 
+    and find the details about native Bluetooth adapter
+
+ 
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/8710866a-208a-457b-8433-df3a07bd2113)
+    
+     a) Analyze the captured WPA handshake from this traffic and report in detail about it to your administrator
+
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/48e6b392-4343-4ac4-b790-edcdedd7e169)
+
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/510dc082-5e10-4a1c-a5bb-3da6b681a28b)
+
+     b) Geo locate all the endpoint of wireless devices
+
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/e435a9f3-5cb8-484c-afe2-20bb24125868)
+
+     c) Analyze the protocol level information transfer between wireless devices.
+
+
+
+
 
 
 
