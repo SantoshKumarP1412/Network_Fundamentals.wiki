@@ -108,9 +108,13 @@ RARP is a less commonly used protocol that serves the opposite purpose of ARP. I
 6. TCPDUMP tool: TCPDUMP is a powerful command-line packet analyzer tool used to capture and analyze network traffic in real-time.
 
     a)Using tcpdump, get the information about the general incoming network traffic with domain names.
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/f582a89b-a8a0-4c32-8368-dad13535dbb0)
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/8fd3811c-a44e-430e-b997-68c5c3190c5a)
 
 
     b) Using tcpdump, get the information about the general incoming network traffic with ip address on specific interface. 
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/59f7b92a-80a9-4adf-b38d-a535edc4b5cf)
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/277baa41-2995-4ccd-9049-d1ddf33af884)
 
 7. Wireshark
 
@@ -173,6 +177,8 @@ RARP is a less commonly used protocol that serves the opposite purpose of ARP. I
 ![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/e435a9f3-5cb8-484c-afe2-20bb24125868)
 
      c) Analyze the protocol level information transfer between wireless devices.
+
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/cc3d64d8-0b72-4bf3-b842-c642655d5163)
 
 
 
