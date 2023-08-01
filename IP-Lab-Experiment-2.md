@@ -180,6 +180,11 @@ RARP is a less commonly used protocol that serves the opposite purpose of ARP. I
 
 ![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/cc3d64d8-0b72-4bf3-b842-c642655d5163)
 
+Correction 
+
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/437d1e33-1765-4051-8175-92cb93ac9607)
+
+
 
 
 
