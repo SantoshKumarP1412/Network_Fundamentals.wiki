@@ -36,11 +36,29 @@ As per screenshot: Content length: 128
 
 7. By inspecting the raw data in the packet content window, do you see any headers within the data that are not displayed in the packet-listing window? If so, name one.
 
-
+No, 
 8. Inspect the contents of the first HTTP GET request from your browser to the server. Do you see an “IF-MODIFIED-SINCE” line in the HTTP GET?
+
+No.
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/325854ec-b14a-45ff-a66e-7c5d38e3a03c)
+
 9. Inspect the contents of the server response. Did the server explicitly return the contents of the file? How can you tell?
+
+Yes can see the content in Line based text data
+
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/8cb44192-7dfc-4335-a6cb-eb9a0405d3de)
+
 10. Now inspect the contents of the second HTTP GET request from your browser to the server. Do you see an “IF-MODIFIED-SINCE:” line in the HTTP GET? What information follows the “IF-MODIFIED-SINCE:” header?
+
+Yes, information is Fri, 04 Aug 2023 05:59:02 GMT\r\n
+
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/711e110f-977a-4e1b-b310-27a3ac66501a)
+
 11. What is the HTTP status code and phrase returned from the server in response to this second HTTP GET? Did the server explicitly return the file’s contents? Explain.
+
+The status code and phrase returned from the server is HTTP/1.1 304 Not Modified. The server didn’t return the contents of the file since the browser loaded it from its cache.
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/d8983ad1-9577-4800-b4e6-7fe35d807661)
+
 12. How many HTTP GET request messages did your browser send? Which packet number in the trace contains the GET message for the Bill or Rights?
 13. Which packet number in the trace contains the status code and phrase associated with the response to the HTTP GET request?
 14. What is the status code and phrase in the response?
