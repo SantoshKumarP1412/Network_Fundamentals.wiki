@@ -36,7 +36,9 @@ As per screenshot: Content length: 128
 
 7. By inspecting the raw data in the packet content window, do you see any headers within the data that are not displayed in the packet-listing window? If so, name one.
 
-No, 
+No, As the content displayed in the webpage is similar to the content present in the line based header, we can say that all headers  are displayed and none of them are encrypted
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/92280113-4cec-45bd-bdb7-1dfcc056d389)
+
 8. Inspect the contents of the first HTTP GET request from your browser to the server. Do you see an “IF-MODIFIED-SINCE” line in the HTTP GET?
 
 No.
@@ -60,8 +62,25 @@ The status code and phrase returned from the server is HTTP/1.1 304 Not Modified
 ![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/d8983ad1-9577-4800-b4e6-7fe35d807661)
 
 12. How many HTTP GET request messages did your browser send? Which packet number in the trace contains the GET message for the Bill or Rights?
+
+There is 1 HTTP GET request sent by browser
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/7d51673f-5757-4291-a25c-0925d85ff3c5)
+
 13. Which packet number in the trace contains the status code and phrase associated with the response to the HTTP GET request?
+
+304 Not Modified.
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/08172b66-15f9-49c2-95d5-2add2070719d)
+
 14. What is the status code and phrase in the response?
+
+Status Code : 304 & Not Modified
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/c75a286a-700e-4e8f-9dcb-b94ca5e2b826)
+
 15. How many data-containing TCP segments were needed to carry the single HTTP response and the text of the Bill of Rights?
+
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/54a9c72d-34eb-46d0-9f74-3a58173ee042)
+
 16. What is the server’s response (status code and phrase) in response to the initial HTTP GET message from your browser?
+
+
 17. When your browser sends the HTTP GET message for the second time, what new field is included in the HTTP GET message?
