@@ -1,17 +1,4 @@
-* Let’s begin our exploration of HTTP by downloading a very simple HTML file - one that is very short and contains no embedded objects. Do the following:
-
-1. Start up your web browser. 
-2. Start the Wireshark packet sniffer, as described in the Introductory lab (but don’t yet begin packet capture). Enter “http” (just the letters, not the quotation marks) in the display-filter-specification window, so that only captured HTTP messages will be displayed later in the packet-listing window. (We’re only interested in the HTTP protocol here, and don’t want to see the clutter of all captured packets).
-3. Wait more than one minute (we’ll see why shortly), and then begin Wireshark packet capture.
-4. Enter the following into your browser
-http://gaia.cs.umass.edu/wireshark-labs/HTTP-wireshark-file1.html
-Your browser should display a very simple, one-line HTML file.
-         Congratulations. You've downloaded the file http://gaia.cs.umass.edu/wireshark-labs/HTTP-wireshark-file1.html!
-5. Stop Wireshark packet capture.
-
-![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/992c80ec-3f8e-44c2-8eda-c84e071b8b18)
-
-
+=========================================================================================================================================================
 1. Is your browser running HTTP version 1.0 or 1.1? What version of HTTP is the server running?
 
 As per the screenshot : HTTP Version is 1.1, Both are running in HTTP 1.1
@@ -50,3 +37,13 @@ As per screenshot: Content length: 128
 7. By inspecting the raw data in the packet content window, do you see any headers within the data that are not displayed in the packet-listing window? If so, name one.
 
 
+8. Inspect the contents of the first HTTP GET request from your browser to the server. Do you see an “IF-MODIFIED-SINCE” line in the HTTP GET?
+9. Inspect the contents of the server response. Did the server explicitly return the contents of the file? How can you tell?
+10. Now inspect the contents of the second HTTP GET request from your browser to the server. Do you see an “IF-MODIFIED-SINCE:” line in the HTTP GET? What information follows the “IF-MODIFIED-SINCE:” header?
+11. What is the HTTP status code and phrase returned from the server in response to this second HTTP GET? Did the server explicitly return the file’s contents? Explain.
+12. How many HTTP GET request messages did your browser send? Which packet number in the trace contains the GET message for the Bill or Rights?
+13. Which packet number in the trace contains the status code and phrase associated with the response to the HTTP GET request?
+14. What is the status code and phrase in the response?
+15. How many data-containing TCP segments were needed to carry the single HTTP response and the text of the Bill of Rights?
+16. What is the server’s response (status code and phrase) in response to the initial HTTP GET message from your browser?
+17. When your browser sends the HTTP GET message for the second time, what new field is included in the HTTP GET message?
