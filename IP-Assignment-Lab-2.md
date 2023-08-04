@@ -82,5 +82,11 @@ Status Code : 304 & Not Modified
 
 16. What is the server’s response (status code and phrase) in response to the initial HTTP GET message from your browser?
 
+Status: 401 & Pharse: Unauthorized 
+
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/0c87f452-81d7-4691-9414-a77f9ae006a5)
 
 17. When your browser sends the HTTP GET message for the second time, what new field is included in the HTTP GET message?
+
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/cf80afa1-1022-4bfe-9a76-e3fe5a7234b3)
+
