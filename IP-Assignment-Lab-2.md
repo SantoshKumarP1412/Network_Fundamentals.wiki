@@ -68,7 +68,7 @@ There is 1 HTTP GET request sent by browser
 
 13. Which packet number in the trace contains the status code and phrase associated with the response to the HTTP GET request?
 
-304 Not Modified.
+Packet number is 23 & 304 Not Modified.
 ![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/08172b66-15f9-49c2-95d5-2add2070719d)
 
 14. What is the status code and phrase in the response?
