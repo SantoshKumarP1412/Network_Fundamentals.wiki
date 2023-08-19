@@ -1,15 +1,37 @@
 1. Perform the following steps to capture the DHCP traffic.
 a) Begin by opening the Windows Command Prompt application. Type “ipconfig /release”.
+
+![WhatsApp Image 2023-08-19 at 11 42 50 AM](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/4186d5c0-516f-49c2-a5a7-5dbfc172df4f)
+
 b) Start up the Wireshark packet sniffer.
+
+![WhatsApp Image 2023-08-19 at 11 42 50 AM (1)](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/471d83ef-eec4-4064-95de-d33b815ed0e2)
+
+
 c) Now go back to the Windows Command Prompt and enter “ipconfig /renew”.
+
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/0e547d24-3d61-4cbc-a266-1e9ad79a9496)
+
+
 d) Wait until the “ipconfig /renew” has terminated. Then enter the same
 command “ipconfig /renew” again.
+
+![WhatsApp Image 2023-08-19 at 11 42 49 AM](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/152b7f14-fb28-49a5-b76e-2eddd3c71e18)
+
+
 e) When the second “ipconfig /renew” terminates, enter the command
 “ipconfig/release” to release the previously-allocated IP address to your
 computer.
+
+![WhatsApp Image 2023-08-19 at 11 42 50 AM](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/a63d64ce-572c-4e83-995f-9b00970e74b4)
+
 f) Finally, enter “ipconfig /renew” to again be allocated an IP address for your
 computer.
+
+![WhatsApp Image 2023-08-19 at 11 42 53 AM](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/33b380fd-33e4-4e3d-979f-55839250a177)
+
 g) Stop Wireshark packet capture.
+
 2. Open the captured traffic file and given pcap file “dhcp” in Wireshark to answer
 the following questions.
 a) Are DHCP messages sent over UDP or TCP?
