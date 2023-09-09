@@ -19,5 +19,9 @@ PC-PT PC2 will not communicate with network 1 but it will communicate to all oth
 
 3.Configure telnet connection on any one of the routers. After this configuration, all systems should be able to take telnet of that router. 
 
+![q3](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/13108269-ea7a-4745-b41a-647609a86949)
+
+![q3 1](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/4daa24f3-1db4-4c68-b725-334cea80473a)
+
 
 4.Create an ACL rule to block any one network from accessing only the telnet protocol of that router. But all other devices from other networks should be able to take telnet after this rule. 
