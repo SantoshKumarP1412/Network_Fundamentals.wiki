@@ -25,3 +25,6 @@ PC-PT PC2 will not communicate with network 1 but it will communicate to all oth
 
 
 4.Create an ACL rule to block any one network from accessing only the telnet protocol of that router. But all other devices from other networks should be able to take telnet after this rule. 
+
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/372cf9b4-185f-466f-a781-aae84d38644d)
+
