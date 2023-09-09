@@ -28,3 +28,6 @@ PC-PT PC2 will not communicate with network 1 but it will communicate to all oth
 
 ![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/79457745-5a7a-42e2-ab4d-a1a87ea19c3d)
 
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/f8391c48-a895-45ae-98ed-850a257f8a72)
+
+
