@@ -52,4 +52,11 @@ g.Try to identify the name of the file downloaded.
 ![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/11c2be0c-52b0-4ca4-b6e6-2ca949629881)
 
 5.Try to export the 20% of data you have captured as traffic in Wireshark while downloading filesin Torrent.
+
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/e952dbc2-adf6-48c6-8e2c-bdc1434c08ba)
+
 6.Afterthe Download completes and when it starts seeding, open the Wireshark and analyze the information being transferred in that traffic. Document the difference in Network traffic
+
+Downloading involves more varied requests for different pieces of the file.
+Seeding - Seeders mainly upload pieces of the file to other peers, and the uploading traffic is
+usually more consistent
