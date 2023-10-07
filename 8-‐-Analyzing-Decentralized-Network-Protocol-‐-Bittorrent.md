@@ -4,12 +4,10 @@
 
 2.Then download any one Torrent file and then save it onyour device. 
 
-![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/27f9bc32-2924-448c-893d-7a7c773ae80a)
-
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/f9ee70ed-7399-4cbb-8c72-15cfb1850052)
 3.Open Wireshark in the background by choosing the appropriate interface.
 
-![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/d7667cf7-f19d-4b68-bf2e-0a2ed0a6dccc)
-
+![WhatsApp Image 2023-10-07 at 23 16 38_4b38a96a](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/9e96f2f1-c71a-48d9-b911-65e570ad7efb)
 4.Then open your torrent file and start the download at least 20%. Stop the capture and document the answers tothe following questions:
 
 ![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/85cefa97-608c-4305-b5dd-1d45dde1f5ef)
@@ -42,8 +40,16 @@ Cancel: Sent to cancel a request previously made.
 Port: Sent by a peer to inform about its listening port for incoming connections
 
 d.Tracker’s status.
+![WhatsApp Image 2023-10-07 at 23 37 16_44b95bff](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/41d367b4-1099-4c2e-b2f2-ea95e5bb8494)
+
 e.DHT status
 f.Identify other peers involved in the communication 
+
+![WhatsApp Image 2023-10-07 at 23 37 15_c251aaca](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/1519c698-3e78-46da-81eb-d8ace19ad77c)
+
 g.Try to identify the name of the file downloaded.
+
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/11c2be0c-52b0-4ca4-b6e6-2ca949629881)
+
 5.Try to export the 20% of data you have captured as traffic in Wireshark while downloading filesin Torrent.
 6.Afterthe Download completes and when it starts seeding, open the Wireshark and analyze the information being transferred in that traffic. Document the difference in Network traffic
