@@ -40,7 +40,8 @@ Cancel: Sent to cancel a request previously made.
 Port: Sent by a peer to inform about its listening port for incoming connections
 
 d.Tracker’s status.
-![WhatsApp Image 2023-10-07 at 23 37 16_44b95bff](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/41d367b4-1099-4c2e-b2f2-ea95e5bb8494)
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/2e1fa6bd-32ab-4934-8022-e64569fae0b7)
+
 
 e.DHT status
 f.Identify other peers involved in the communication 
