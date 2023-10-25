@@ -22,6 +22,7 @@ of each function used in the server script is given below:
 
 Server.py:
 
+```
 import time, socket print("\nWelcome to Chat Room\n") print("Initializing	\n")
 time.sleep(1)
 s = socket.socket()
@@ -39,8 +40,11 @@ message = input("Me : ") if message == "[e]":
 message = "Left chat room!" conn.send(message.encode()) print("\n")
 break conn.send(message.encode()) message = conn.recv(1024) message = message.decode() print(s_name, ":", message)
 
+```
+
 Client.py:
 
+```
 import time, socket, sys
 
 print("\nWelcome to Chat Room\n") print("Initialising	\n")
@@ -63,12 +67,17 @@ message = s.recv(1024) message = message.decode() print(s_name, ":", message) me
 if message == "[e]":
 message = "Left chat room!" s.send(message.encode()) print("\n")
 break s.send(message.encode())
+
+```
  
 
 
 Server.py Screenshot:
+
 ![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/6069a82a-c36d-437f-99cc-6f87a9151ef5)
+
 Client.py Screenshot:
+
 ![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/2bab71b4-8a82-440a-aabf-132827640c83)
 
 
@@ -77,20 +86,20 @@ Client-1, Client-2).
 
 
 Server to Client message and its port
+
 ![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/3b4125a8-9956-44f5-926a-d42c4fd3b352)
 
 Client to server message and its port
+
 ![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/f1ab6277-450b-4ccb-8561-f406556d0118)
 
 
 The Client machines (Client-1 or client 2) and Admin machines are installed in different VMsor same. All the machines are interconnected
 through a network switch with different IP addresses. The admin runs a program that generates 2048-bit RSA public and private keys for a Client that wants to communicate. Admin generates 2048-bit RSA public and private keys for Client-1 and Client-2. The private keys are distributed to client machines, and public keys are stored in a structure in the admin machine. When Client-1 wants to send a message to Client-2, it encrypts the messages with the public key of Client-2. Client-2 decrypts the message with its private key. A similar communication pattern from Client-2 to Client-1 needs to be maintained.
 
-
-Server.py 
-
 Server.py
 
+```
 import socket
 import rsa
 
@@ -128,11 +137,11 @@ client_socket.close()
 server_socket.close()
 
 
-client.py
-
+```
 
 Client.py
 
+```
 import socket
 import rsa
 
@@ -162,6 +171,7 @@ while True:
 
 client_socket.close()
 
+```
 
 Client to server to server to client 
 
