@@ -89,45 +89,40 @@ through a network switch with different IP addresses. The admin runs a program t
 
 Server.py 
 
+Server.py
+
 import socket
 import rsa
 
-# generating the public key and the private key
+# Load public and private keys from files
+with open("public.pem", "rb") as f:
+    public_key = rsa.PublicKey.load_pkcs1(f.read())
+with open("private.pem", "rb") as f:
+    private_key = rsa.PrivateKey.load_pkcs1(f.read())
 
-public_key, private_key = rsa.newkeys(1024)
-
-with open("public.pem", "wb") as f:
-    f.write(public_key.save_pkcs1("PEM"))
-
-with open("private.pem", "wb") as f:
-    f.write(private_key.save_pkcs1("PEM"))
-
-# Create a socket
 server_socket = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
-
-# Bind the socket to a specific address and port
-server_address = ('localhost', 12345)
+server_address = ('localhost', 54321)
 server_socket.bind(server_address)
-
-# Listen for incoming connections
 server_socket.listen(1)
 
 print("Waiting for a connection...")
 
-# Accept a connection
 client_socket, client_address = server_socket.accept()
 print(f"Connection from {client_address}")
 
 while True:
-    data = client_socket.recv(1024)
-    if not data:
-        break
-    with open("private.pem", "rb") as f:
-        private_key = rsa.PrivateKey.load_pkcs1(f.read())
-    print(data)
-    plain_text = rsa.decrypt(data, private_key)
-    print(f"Received: {plain_text.decode()}")
+    # Receiving message from client
+    client_message = client_socket.recv(1024)
+    print(client_message)
+    client_message = rsa.decrypt(client_message, private_key)
+    print("Client:", client_message.decode())
 
+    # Sending message from server to client
+    server_response = input("Server: ")
+    client_socket.send(rsa.encrypt(server_response.encode(), public_key))
+
+    if server_response.lower() == 'exit':
+        break
 
 client_socket.close()
 server_socket.close()
@@ -136,33 +131,40 @@ server_socket.close()
 client.py
 
 
+Client.py
+
 import socket
-import rsa 
-# Create a socket
+import rsa
+
 client_socket = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
-
-# Server address and port
-server_address = ('localhost', 12345)
-
-# Connect to the server
+server_address = ('localhost', 54321)
 client_socket.connect(server_address)
 
+# Load public and private keys from files
+with open("public.pem", "rb") as f:
+    public_key = rsa.PublicKey.load_pkcs1(f.read())
+with open("private.pem", "rb") as f:
+    private_key = rsa.PrivateKey.load_pkcs1(f.read())
+
 while True:
-    message = input("Enter a message: ")
-    msg = message
-    with open("public.pem", "rb") as f:
-        public_key = rsa.PublicKey.load_pkcs1(f.read())
-    # encypting the message with public key
-    message = rsa.encrypt(message.encode(),public_key)
-    client_socket.send(message)
-    if msg == 'exit':
+    # Sending message from client to server
+    client_message = input("Client: ")
+    client_socket.send(rsa.encrypt(client_message.encode(), public_key))
+
+    # Receiving message from server
+    server_response = client_socket.recv(1024)
+    print(server_response)
+    server_response = rsa.decrypt(server_response, private_key)
+    print("Server:", server_response.decode())
+
+    if client_message.lower() == 'exit':
         break
 
-client_socket.close() 
+client_socket.close()
 
-Client to server 
-![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/d153e70f-1cb4-4dc4-87d1-58bdd1f73bcf)
 
+Client to server to server to client 
+
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/1e017083-7a67-4b37-9fd1-b1553bb8d012)
 
 Wireshark Traffic
-![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/d8e3a0c1-3940-4701-bc26-58e58ef0530b)
