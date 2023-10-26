@@ -179,3 +179,132 @@ Client to server to server to client
 
 Wireshark Traffic
 ![WhatsApp Image 2023-10-25 at 16 17 34_12a378a1](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/59c7bc09-8521-431a-a05a-1d3e895f77b7)
+
+
+RSA two way communication between 2 clients
+
+Serv.py
+
+import socket
+import threading
+import rsa
+
+# generating the public key and the private key
+
+public_key, private_key = rsa.newkeys(1024)
+
+with open("public.pem", "wb") as f:
+    f.write(public_key.save_pkcs1("PEM"))
+
+with open("private.pem", "wb") as f:
+    f.write(private_key.save_pkcs1("PEM"))
+
+# Define the server host and port
+HOST = '0.0.0.0'  # Use '0.0.0.0' to accept connections from any IP address
+PORT = 12345
+
+# Create a socket
+server_socket = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+
+# Bind the socket to the host and port
+server_socket.bind((HOST, PORT))
+
+# Listen for incoming connections
+server_socket.listen(2)  # Allow up to 2 clients to connect
+
+# List to hold client connections
+client_connections = []
+
+def handle_client(client_socket):
+    while True:
+        try:
+            message = client_socket.recv(1024)
+            with open("private.pem", "rb") as f:
+                private_key = rsa.PrivateKey.load_pkcs1(f.read())
+            plain_text = rsa.decrypt(message, private_key)
+            plain_text = plain_text.decode('utf-8')
+            if plain_text=='exit':
+                    break
+            if not message:
+                break
+
+            # Broadcast the message to all connected clients
+            for connection in client_connections:
+                if connection != client_socket:
+                    with open("public.pem", "rb") as f:
+                        public_key = rsa.PublicKey.load_pkcs1(f.read())
+                    plain_text = rsa.encrypt(plain_text.encode(),public_key)
+                    connection.send(plain_text)
+        except ConnectionResetError:
+            break
+
+    # Remove the disconnected client from the list
+    client_connections.remove(client_socket)
+    client_socket.close()
+
+while True:
+    print("Server is listening for incoming connections...")
+    client_socket, client_address = server_socket.accept()
+    print(f"Accepted connection from {client_address}")
+    client_connections.append(client_socket)
+
+    # Create a new thread to handle the client
+    client_thread = threading.Thread(target=handle_client, args=(client_socket,))
+    client_thread.start()
+
+cli.py
+
+import socket
+import threading
+import rsa
+# Define the server host and port
+HOST = '192.168.219.133'  # Change this to the server's address
+PORT = 12345
+
+def receive_messages(client_socket):
+    while True:
+
+        try:
+            message = client_socket.recv(1024)
+            with open("private.pem", "rb") as f:
+                private_key = rsa.PrivateKey.load_pkcs1(f.read())
+            plain_text = rsa.decrypt(message, private_key)
+            if plain_text =='exit':
+                break
+            print("\n")
+            print(f"Received: {plain_text.decode()}")
+        except ConnectionResetError:
+            print("Disconnected from the server.")
+            break
+
+# Create a socket for the client
+client_socket = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+
+# Connect to the server
+client_socket.connect((HOST, PORT))
+
+# Start a thread to receive and display messages
+receive_thread = threading.Thread(target=receive_messages, args=(client_socket,))
+receive_thread.start()
+
+# Send messages to the server
+while True:
+    with open("public.pem", "rb") as f:
+        public_key = rsa.PublicKey.load_pkcs1(f.read())
+    message = input("Enter the message to send : ")
+    msg = message
+    if message == 'exit':
+        break
+    else:
+        message = rsa.encrypt(message.encode(),public_key)
+        client_socket.send(message)
+   
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/d99cf2eb-dbbf-43a0-9e94-4e766594b9b2)
+
+
+Wireshark Traffic 
+
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/f396ae0c-69ca-409a-80be-728f185605e1)
+
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/3d6244c3-1633-4b46-9d53-4e5f1d2a6ca0)
+
