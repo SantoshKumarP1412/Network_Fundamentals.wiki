@@ -726,7 +726,6 @@ while True:
 Executing the server command in the gateway and do the same for the host U
 on host U
 
-![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/a345cfdc-22a3-4492-9b10-d859b2f8513a)
 
 after that open a telnet connection on host U by typing the command telnet 192.168.60.101
 (note: in this scenario we are going to access host_V shell on host_U using telnet the ip address 192.168.60.101 is the internal gateway address of Host_V)
