@@ -27,6 +27,7 @@ The devices are not connecting since that are not on the same network.
 Task 2: Create and Configure TUN Interface
 
 Task 2.a: Name of the Interface
+```
 
 import fcntl
 import struct
@@ -84,6 +85,7 @@ os.system("ip link set dev {} up".format(ifname))
 while True:
     time.sleep(10)
     # Your packet processing logic can go here
+```
 ![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/1cc04245-6f2b-411c-9735-df86d59ccebc)
 
 In the first line, UP, LOWER_UP indicates that the suz0 tunnel interface is enabled,and the device is connected to the network.
