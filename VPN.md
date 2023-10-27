@@ -28,7 +28,7 @@ Task 2: Create and Configure TUN Interface
 
 Task 2.a: Name of the Interface
 
-
+````
 import fcntl
 import struct
 import os
@@ -49,7 +49,7 @@ ifname = ifname_bytes.decode(’UTF-8’)[:16].strip("\x00")
 print("Interface Name: {}".format(ifname))
 while True:
 time.sleep(10)
-
+````
 ![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/1ad980e3-737e-4f7c-9530-17a7546ecae7)
 
 the above code create a new TUN interface suz0 ip address | grep lin0
