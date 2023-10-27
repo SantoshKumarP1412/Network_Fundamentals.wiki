@@ -57,7 +57,7 @@ the above code create a new TUN interface suz0 ip address | grep lin0
 ![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/6c074d0f-d38b-4e6e-a857-8de5c9738426)
 
 Task 2.b: Set up the TUN Interface
-
+````
 #!/usr/bin/python3
 import fcntl
 import struct
@@ -86,13 +86,14 @@ os.system("ip link set dev {} up".format(ifname))
 while True:
     time.sleep(10)
     # Your packet processing logic can go here
-
+````
 ![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/1cc04245-6f2b-411c-9735-df86d59ccebc)
 
 In the first line, UP, LOWER_UP indicates that the suz0 tunnel interface is enabled,and the device is connected to the network.
 The last line indicates that the IP address subnet 192.168.53.99/24 was assigned tothe tun interface.
 
 Task 2.c: Read from the TUN Interface
+````
 #!/usr/bin/python3
 import fcntl
 import struct
@@ -133,7 +134,7 @@ while True:
         print(f"Error processing packet: {e}")
     
     time.sleep(1)  # Adjust the sleep time as needed
-
+````
 ![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/67f432b8-9274-4a06-9575-c01de862f3bc)
 
 Please run the revised lin.py program on Host U, configure the TUN interface accordingly, and then conduct the following experiments. Please describe your observations:
@@ -146,7 +147,7 @@ Task 2.d: Write to the TUN Interface
 
 After getting a packet from the TUN interface, if this packet is an ICMP echo request packet, construct a corresponding echo reply packet and write it to the TUN interface. Please provide evidence to show that the code works as expected.
 the above process can be done by using this code
-
+````
 #!/usr/bin/python3
 import fcntl
 import struct
@@ -208,11 +209,11 @@ while True:
         print(f"Error processing packet: {e}")
     
     time.sleep(1)  # Adjust the sleep time as needed
-
+````
 ![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/3d012e94-4dd4-4419-ba10-fb50029e9070)
 
 Instead of writing an IP packet to the interface, write some arbitrary data to the interface, and report your observation.
-
+````
 #!/usr/bin/python3
 import fcntl
 import struct
@@ -263,7 +264,7 @@ while True:
         print(f"Error processing packet: {e}")
     
     time.sleep(1)  # Adjust the sleep time as needed
-
+````
 ![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/76c0ef12-5001-4a9d-ae6a-977705aecc6d)
 
 When sudo ./task26.py is run, WireShark can be used to capture the packets in lin0 interface. After ping 192.168.53.20 is executed in a new terminal, WireShark logs the following packets:
@@ -302,7 +303,7 @@ On the VPN Server, we can now see that the ICMP packets are received as shown be
 ![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/5e933286-d468-40ad-9972-5c91a64c45be)
 
 Transferring of ICMP to the internal network
-
+````
 #!/usr/bin/python3
 import fcntl
 import struct
@@ -376,9 +377,9 @@ finally:
     # Close the resources when done
     os.close(tun)
     sock.close()
-
+````
 after this we will use the other client.py code to send ICMP packet to the internal network 192.168.60.1
-
+````
 #!/usr/bin/python3
 import fcntl
 import struct
@@ -443,10 +444,10 @@ while True:
         print(f"Error processing packet: {e}")
     
     time.sleep(1)  # Adjust the sleep time as needed
-
+````
 server program
 server program for task 3
-
+````
 #!/usr/bin/python3
 import socket
 from scapy.all import *
@@ -462,7 +463,7 @@ while True:
     print("{}:{} --> {}:{}".format(ip, port, IP_A, PORT))
     pkt = IP(data)
     print("Inside: {} --> {}".format(pkt.src, pkt.dst))
-
+````
 Task 4: Set Up the VPN Server
 
 After tun server.py gets a packet from the tunnel, it needs to feed the packet to the kernel, so the kernel can route the packet towards its final destination. This needs to be done through a TUN interface, just like what we did in Task 2. Please modify tun server.py, so it can do the following: • Create a TUN interface and configure it. • Get the data from the socket interface; treat the received data as an IP packet. • Write the packet to the TUN interface. Before running the modified tun server.py, we need to enable the IP forwarding. Unless specifi-cally configured, a computer will only act as a host, not as a gateway. VPN Server needs to forward packetsbetween the private network and the tunnel, so it needs to function as a gateway. We need to enable the IP forwarding for a computer to behave like a gateway. IP forwarding can be enabled using the following command:
@@ -474,7 +475,7 @@ since i have already incorporated this command in the program itself we can skip
 now Testing. If everything is set up properly, we can ping Host V from Host U. The ICMP echo requestpackets should eventually arrive at Host V through the tunnel. Please show your proof. It should be noted that although Host V will respond to the ICMP packets, the reply will not get back to Host U, because we have not set up everything yet. Therefore, for this task, it is sufficient to show (using Wireshark) that the ICMP packets have arrived at Host V.
 
 client
-
+````
 #!/usr/bin/python3
 import fcntl
 import struct
@@ -539,9 +540,9 @@ while True:
         print(f"Error processing packet: {e}")
     
     time.sleep(1)  # Adjust the sleep time as needed
-
+````
  server
-
+````
 #!/usr/bin/python3
 import fcntl
 import struct
@@ -591,7 +592,7 @@ while True:
 
     except Exception as e:
         print(f"Error processing packet: {e}")
-
+````
 wireshark output
 
 ![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/8065b0d5-1d30-4363-8a73-1ab23cae2afa)
@@ -603,6 +604,7 @@ Task 5: Handling Traffic in Both Directions
 On Host V, the default gateway has to be set as the Gateway with the following command:
 
 server code 
+````
 #!/usr/bin/python3
 import fcntl
 import struct
@@ -657,9 +659,9 @@ while True:
             pkt = IP(packet)
             print("From tun ==>: {} --> {}".format(pkt.src, pkt.dst))
             sock.sendto(packet, (ip, port))
-
+````
 client code
-
+````
 #!/usr/bin/python3
 import fcntl
 import struct
@@ -724,7 +726,7 @@ while True:
         print(f"Error processing packet: {e}")
 
     time.sleep(1)  # Adjust the sleep time as needed
-
+````
 
 Executing the server command in the gateway and do the same for the host U
 on host U
