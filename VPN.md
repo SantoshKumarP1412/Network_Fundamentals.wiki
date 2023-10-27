@@ -57,6 +57,7 @@ the above code create a new TUN interface suz0 ip address | grep lin0
 ![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/6c074d0f-d38b-4e6e-a857-8de5c9738426)
 
 Task 2.b: Set up the TUN Interface
+````
 #!/usr/bin/python3
 import fcntl
 import struct
@@ -85,6 +86,7 @@ os.system("ip link set dev {} up".format(ifname))
 while True:
     time.sleep(10)
     # Your packet processing logic can go here
+````
 ```
 ![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/1cc04245-6f2b-411c-9735-df86d59ccebc)
 
