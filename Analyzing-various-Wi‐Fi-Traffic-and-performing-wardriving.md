@@ -1,4 +1,4 @@
-1.Capture various Wi-Fi traffic as per the below instructions:\
+1.Capture various Wi-Fi traffic as per the below instructions:
 
 a. Open Wi-Fi (No Password) -Personal
 b. Wi-Fi with WPA2 –Personal (As an insider)
