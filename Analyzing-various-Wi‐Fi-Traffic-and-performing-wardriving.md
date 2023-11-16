@@ -57,3 +57,16 @@ f. Mark your observations on the difference between wpa2 personal and wpa2 enter
 g. Add your further observations on the traffic that can lead to a leak of sensitive information from this captured traffic.
 
 3.Perform wardriving using Wigile (Mobile application)and record your observations on various technical and sensitive details related to Wi-Fi which are available public.
+[3. WigleWifi_20231116102324.csv](https://github.com/SantoshKumarP1412/Network_Fundamentals/files/13380946/3.WigleWifi_20231116102324.csv)
+
+
+We are able to see the latitude and longitude location of the Access Point.
+
+We are also able to see the Channel in which the Access Point is broadcasting the beacons.
+
+We are able to see the AuthMode and MAC address of the Access Point.
+
+The KML file was imported to Google Earth and the location of the different access points were seen in the map
+
+![image](https://github.com/SantoshKumarP1412/Network_Fundamentals/assets/140537888/2294d545-d47c-453a-83f0-4b1dbc38f91e)
+
